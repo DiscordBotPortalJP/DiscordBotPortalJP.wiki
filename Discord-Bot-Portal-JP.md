@@ -1,4 +1,5 @@
-- website: https://discordbot.jp
+- website: https://discordbotportaljp.github.io/DiscordBotPortalJP/
+- blog: https://discordbot.jp
 - discord: https://discord.com/invite/FWw6VqQ
 - twitter: https://twitter.com/discordbot_jp
 - note: https://note.com/discordbotjp

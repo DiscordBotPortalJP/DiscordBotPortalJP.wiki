@@ -1,1 +1,4 @@
-Welcome to the DiscordBotPortalJP wiki!
+- website: https://discordbot.jp
+- twitter: https://twitter.com/discordbot_jp
+- note: https://note.com/discordbotjp
+- zenn: https://zenn.dev/discordbotjp
